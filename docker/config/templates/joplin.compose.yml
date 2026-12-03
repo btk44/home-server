@@ -1,0 +1,28 @@
+services:
+  joplin:
+    image: joplin/server:${JOPLIN_VERSION:-latest}
+    container_name: joplin
+    restart: ${RESTART_POLICY}
+    environment:
+      APP_PORT: 22300
+      APP_BASE_URL: ${JOPLIN_BASE_URL}          # container ip or domain name used in nginx proxy
+      DB_CLIENT: pg
+                                                # in case of changing HOST to ip, you have to change PORT to external port
+      POSTGRES_HOST: postgres                   # postgres container name
+      POSTGRES_PORT: 5432                       # postgres container internal port 
+      POSTGRES_USER: ${POSTGRES_USER}           # this is taken from postgres environment variables
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD}" # this is taken from postgres environment variables
+      
+      POSTGRES_DATABASE: ${JOPLIN_DB_NAME}
+      TZ: ${TZ}
+    ports:
+      - "${JOPLIN_PORT}:22300"
+    volumes:
+      - "${DOCKER_SETUP_DIR}/joplin/data:/root/.config/joplin"
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    external: true
+    name: ${APP_NETWORK}

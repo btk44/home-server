@@ -62,6 +62,8 @@ docker_stop() {
 docker_up() {
     confirm 'Want to continue with compose up? (y/n): '
 
+    display_info_message
+
     local setup_created=false
     if [[ ! -f "$SETUP_DIR/$1/$1.compose.yml" ]]; then
         confirm 'Container setup does not exist. Create it? (y/n): '

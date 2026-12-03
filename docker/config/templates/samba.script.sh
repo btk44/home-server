@@ -2,6 +2,8 @@
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 . "$SCRIPT_DIR/../scripts/env-helper.sh"
 
+display_info_message() { }
+
 docker_process_env_file() { 
     local -a env_lines=()
     local samba_admin_user="${LINUX_USER_NAME}_admin"
