@@ -21,6 +21,13 @@ docker_create_container_specific_data() {
 
     mkdir -p "$container_setup_dir/data"
     cp "$SCRIPT_DIR/joplin.compose.yml" "$container_setup_dir/joplin.compose.yml"
+
+    # Create Joplin database if it doesn't exist
+    set -a
+    . "$SETUP_DIR/.env"
+    set +a
+    as_root docker exec postgres psql -U "$POSTGRES_USER" -tc "SELECT 1 FROM pg_database WHERE datname = '$JOPLIN_DB_NAME'" | grep -q 1 || \
+    as_root docker exec postgres psql -U "$POSTGRES_USER" -c "CREATE DATABASE \"$JOPLIN_DB_NAME\" OWNER $POSTGRES_USER;"
 }
 
 docker_post_create_actions() {   
