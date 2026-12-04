@@ -9,7 +9,7 @@ display_info_message() {
 
 docker_process_env_file() { 
     # Check if postgres container is running
-    if ! docker ps --format '{{.Names}}' | grep -q "^postgres$"; then
+    if ! as_root docker ps --format '{{.Names}}' | grep -q "^postgres$"; then
         fail "Error: Postgres container is not running. Please create and run Postgres first before creating Joplin.\n"
     fi
 

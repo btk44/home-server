@@ -177,7 +177,7 @@ main(){
     selected_script="$selected_option"
     . "$SCRIPT_DIR/templates/$selected_script.script.sh"
 
-    operations=("start" "stop" "restart" "compose up" "compose down" "update image" "remove setup")
+    operations=("start" "stop" "compose up" "compose down" "update image" "remove setup")
     select_option operations "Select operation for container >> $selected_script:"
     selected_operation="$selected_option"
 

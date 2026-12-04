@@ -13,12 +13,14 @@ services:
       NODE_ENV: production
 
       DB_TYPE: postgresdb
-      DB_POSTGRESDB_HOST: ${DB_POSTGRESDB_HOST}
-      DB_POSTGRESDB_PORT: ${DB_POSTGRESDB_PORT}
-      DB_POSTGRESDB_DATABASE: ${DB_POSTGRESDB_DATABASE}
-      DB_POSTGRESDB_USER: ${DB_POSTGRESDB_USER}
-      DB_POSTGRESDB_PASSWORD: ${DB_POSTGRESDB_PASSWORD}
-      DB_POSTGRESDB_SCHEMA: ${DB_POSTGRESDB_SCHEMA:-public}
+      # in case of changing HOST to server ip, you have to change PORT to external port: ${POSTGRES_PORT}
+      DB_POSTGRESDB_HOST: postgres              # postgres container name
+      DB_POSTGRESDB_PORT: 5432                  # postgres container internal port 
+      DB_POSTGRESDB_USER: ${POSTGRES_USER}           # this is taken from postgres environment variables
+      DB_POSTGRESDB_PASSWORD: "${POSTGRES_PASSWORD}" # this is taken from postgres environment variables
+      DB_POSTGRESDB_SCHEMA: public
+
+      N8N_SECURE_COOKIE: ${N8N_SECURE_COOKIE}
 
       GENERIC_TIMEZONE: ${TZ}
       TZ: ${TZ}
