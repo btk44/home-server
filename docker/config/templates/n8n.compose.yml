@@ -11,6 +11,7 @@ services:
       N8N_PROTOCOL: ${N8N_PROTOCOL}
       WEBHOOK_URL: ${N8N_WEBHOOK_URL}
       NODE_ENV: production
+      N8N_ENCRYPTION_KEY: ${N8N_ENCRYPTION_KEY}
 
       DB_TYPE: postgresdb
       # in case of changing HOST to server ip, you have to change PORT to external port: ${POSTGRES_PORT}
@@ -26,7 +27,7 @@ services:
       GENERIC_TIMEZONE: ${TZ}
       TZ: ${TZ}
     volumes:
-      - n8n_data:${DOCKER_SETUP_DIR}/n8n/data
+      - n8n_data:/home/node/.n8n
       - ${DOCKER_SETUP_DIR}/n8n/local-files:/files
     networks:
       - app-network
