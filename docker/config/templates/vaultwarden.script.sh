@@ -3,7 +3,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 . "$SCRIPT_DIR/../scripts/env-helper.sh"
 . "$SCRIPT_DIR/../scripts/functions.sh"
 
-display_info_message() { }
+display_info_message() { return 0; }
 
 docker_process_env_file() { 
     confirm 'This container requires argon2 package to secure admin password, it will installed now, continue? (y/n)'

@@ -2,7 +2,7 @@
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 . "$SCRIPT_DIR/../scripts/env-helper.sh"
 
-display_info_message() { }
+display_info_message() { return 0; }
 
 docker_process_env_file() { 
     local -a env_lines=()
