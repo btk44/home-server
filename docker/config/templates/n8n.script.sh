@@ -14,6 +14,10 @@ docker_process_env_file() {
         fail "Error: Postgres container is not running. Please create and run Postgres first before creating N8N.\n"
     fi
 
+    printf "\nN8N Encryption Key:\n"
+    printf "$(openssl rand -hex 32)\n"
+    printf "Please use this key as N8N_ENCRYPTION_KEY during environment setup\n\n"
+
     process_general_env_file "$SCRIPT_DIR/$1.env" "$1"
 }
 

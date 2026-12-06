@@ -47,8 +47,8 @@ This setup assumes that you have:
 - once system is booted log in with your user and password
 - run following commands:
   ```bash
-  mkdir -p ~/.ssh nano 
-  ~/.ssh/authorized_keys 
+  mkdir -p ~/.ssh
+  nano ~/.ssh/authorized_keys 
   ```
 - save empty file `ctrl+o -> enter -> ctrl+x`
 
