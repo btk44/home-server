@@ -32,8 +32,8 @@ docker_create_container_specific_data() {
     set -a
     . "$SETUP_DIR/.env"
     set +a
-    as_root docker exec postgres psql -U "$POSTGRES_USER" -tc "SELECT 1 FROM pg_database WHERE datname = '$DB_POSTGRESDB_DATABASE'" | grep -q 1 || \
-    as_root docker exec postgres psql -U "$POSTGRES_USER" -c "CREATE DATABASE \"$DB_POSTGRESDB_DATABASE\" OWNER $POSTGRES_USER;"
+    as_root docker exec postgres psql -U "$POSTGRES_USER" -tc "SELECT 1 FROM pg_database WHERE datname = '$N8N_POSTGRES_DATABASE'" | grep -q 1 || \
+    as_root docker exec postgres psql -U "$POSTGRES_USER" -c "CREATE DATABASE \"$N8N_POSTGRES_DATABASE\" OWNER $POSTGRES_USER;"
 }
 
 docker_post_create_actions() { 
