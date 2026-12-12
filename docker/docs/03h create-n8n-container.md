@@ -24,11 +24,11 @@
   # n8n
   N8N_VERSION=latest
   N8N_PORT=5678
-  N8N_HOST=n8n.yourdomain.com_or_ip # ---------> use ip if you don't use nginx pm
-  N8N_WEBHOOK_URL=n8n.yourdomain.com_or_ip # --> use ip if you don't use nginx pm
-  N8N_PROTOCOL=https  # -----------------------> set this to http if you don't use nginx pm 
+  N8N_HOST=https://n8n.yourdomain.com_or_ip # ----------> use ip if you don't use nginx pm
+  N8N_WEBHOOK_URL=https://n8n.yourdomain.com_or_ip # ---> use ip if you don't use nginx pm
+  N8N_PROTOCOL=https  # --------------------------------> set this to http if you don't use nginx pm 
   N8N_POSTGRES_DATABASE=n8n
-  N8N_SECURE_COOKIE=true # --------------------> set this to false if you don't use nginx pm
+  N8N_SECURE_COOKIE=true # -----------------------------> set this to false if you don't use nginx pm
   N8N_ENCRYPTION_KEY=017A5A30FBC437D202D47A76CA421659
   ```
 
