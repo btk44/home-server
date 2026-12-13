@@ -106,3 +106,11 @@ Once the disk is set up we can perform a backup:
   ```
 ### 4. Using GUI
 
+If you have your disk set up and want to read it in any operating OS you can install VeraCrypt GUI version that can be found here: **[VeraCrypt downloads](https://veracrypt.io/en/Downloads.html)**. Once it is done:
+- plug your encrypted disk in and run VeraCrypt. 
+- you should see following window. Hit `Select Device` and pick your disk then hit `OK`
+  <img alt="VeraCrypt gui pick a disk" src="../../assets/images/veracrypt-gui-mount.png" />
+- then hit `Mount` in bottom left corner and you will be prompted for disk passphrase (you may also be prompted for your admin account password):
+  <img alt="VeraCrypt gui mount" src="../../assets/images/veracrypt-gui-pass.png" />
+- after providing the password the disk should be mounted. Double clicking on the disk should open file explorer
+- when you're done with changes you can click `Unmount` and detach the disk
