@@ -1,5 +1,7 @@
 ### 0. Setup assumptions
 
+**Important note**: this encryption will work under Linux. Other OS may need complex setup to read data from the disk. If you need cross-platform encryption use **[VeraCrypt](./02b%20encrypt-veracrypt-backup-disk.md)** setup.
+
 This setup assumes that you have:
 - Ubuntu server installed
 - OpenSSH server installed during Ubuntu installation process and have it configured with passwords or keys

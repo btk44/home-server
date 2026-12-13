@@ -1,5 +1,7 @@
 ### 0. Setup assumptions
 
+**Important note**: this encryption will work in all operating systems but requires additional software (VeraCrypt CLI/GUI). If you need Linux only solution then go with **[LUKS encryption](./02a%20encrypt-luks-backup-disk.md)** setup.
+
 This setup assumes that you have:
 - Ubuntu server installed
 - OpenSSH server installed during Ubuntu installation process and have it configured with passwords or keys
@@ -85,14 +87,14 @@ Once the disk is set up we can perform a backup:
 - mount disk:
   ```bash
   sudo mkdir -p /mnt/backup-vera
-  sudo veracrypt --text --mount /dev/sdb1 /mnt/backup-vera
+  sudo veracrypt --text --mount /dev/sdb /mnt/backup-vera
   ```
 - you will be asked for your sudo password and then:
   ```
-  Enter password for /dev/sdb1: <--------- your encryption password
-  Enter PIM for /dev/sdb1:  <------------------------------- empty
-  Enter keyfile [none]:    <-------------------------------- empty
-  Protect hidden volume (if any)? (y=Yes/n=No) [No]: <------ empty
+  Enter password for /dev/sdb: <--------- your encryption password
+  Enter PIM for /dev/sdb:  <------------------------------- empty
+  Enter keyfile [none]:    <------------------------------- empty
+  Protect hidden volume (if any)? (y=Yes/n=No) [No]: <----- empty
   ```
 - enter only the password, the rest should be empty
 - run backup
