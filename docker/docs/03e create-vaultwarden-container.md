@@ -54,6 +54,16 @@
 
 - if you have Nginx Proxy Manager set up you can set a proxy host for vaultwarden like shown:
   <img alt="Konfiguracja proxy hosta Vaultwarden w Nginx Proxy Manager" src="../../assets/images/vaultwarden-nginx-setup-2.png" />
+- if you have this nginx setup you can skip exposing ports to local network by commenting out these lines in compose file (put # at the line start):
+  ```
+  #  ports:
+  #    - "${VAULTWARDEN_HTTP_PORT}:80"
+  ```
+- then compose down an up the container:
+  ```bash
+  sudo docker compose --file vaultwarden/vaultwarden.compose.yml --env-file .env down
+  sudo docker compose --file vaultwarden/vaultwarden.compose.yml --env-file .env up -d
+  ```
 
 #### > Admin Panel
 

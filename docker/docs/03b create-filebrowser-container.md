@@ -59,3 +59,13 @@
 
 - if you have Nginx Proxy Manager set up you can set a proxy host for filebrowser as shown
   <img alt="Nginx Proxy Manager add proxy host configuration" src="../../assets/images/filebrowser-proxy-host-configuration.png" />
+- if you have this nginx setup you can skip exposing ports to local network by commenting out these lines in compose file (put # at the line start):
+  ```
+  #    ports:
+  #    - "${FILEBROWSER_HTTP_PORT}:80"
+  ```
+- then compose down an up the container:
+  ```bash
+  sudo docker compose --file filebrowser/filebrowser.compose.yml --env-file .env down
+  sudo docker compose --file filebrowser/filebrowser.compose.yml --env-file .env up -d
+  ```

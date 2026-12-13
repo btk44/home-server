@@ -42,4 +42,13 @@
 
 - if you have Nginx Proxy Manager set up you can set a proxy host for portainer as shown
   <img alt="Portainer proxy host configuration in Nginx Proxy Manager" src="../../assets/images/portainer-proxy-host-configuration.png" />
-
+- if you have this nginx setup you can skip exposing ports to local network by commenting out these lines in compose file (put # at the line start):
+  ```
+  #  ports:
+  #    - "${PORTAINER_HTTPS_PORT}:9443"
+  ```
+- then compose down an up the container:
+  ```bash
+  sudo docker compose --file portainer/portainer.compose.yml --env-file .env down
+  sudo docker compose --file portainer/portainer.compose.yml --env-file .env up -d
+  ```
