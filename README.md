@@ -16,12 +16,12 @@ The server will be be hosted on Ubuntu Server and all disks will be encrypted.
 - full control over disks and applicatons installed
 - full disk encryptions to ensure data protection in case of theft
 
-### Chalenges:
+### Challenges:
 - you have to maintain the infrastructure
 - encryption requires passphrase each time server boots up (can be solved with 2nd device and tang server)
 - no second location backup (can be solved if you have second server i.e. at parents house)
 
-### Start here: ****-------->> [setup guides](./docker/docs/00%20server%20setup.md) <<--------****
+### Start here: ****-------->> [setup guides](./docker/docs/1.0%20server%20setup.md) <<--------****
 
 ### To do: 
 - setup instructions for tang server and auto boot up
