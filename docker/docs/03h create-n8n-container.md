@@ -57,7 +57,7 @@
   sudo docker compose --file n8n/n8n.compose.yml --env-file .env down
   ```
 - if you have Nginx Proxy Manager set up you can set a proxy host for vaultwarden like shown:
-  <img alt="N8N proxy host configuration in Nginx Proxy Manager" src="../../assets/images/n8n-proxy-host-configuration.png" />
+  <img alt="N8N proxy host configuration in Nginx Proxy Manager" src="assets/images/n8n-proxy-host-configuration.png" />
 - if you have this nginx setup you can skip exposing ports to local network by commenting out these lines in compose file (put # at the line start):
   ```
   #  ports:

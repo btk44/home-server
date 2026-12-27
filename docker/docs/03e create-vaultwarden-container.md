@@ -53,7 +53,7 @@
 - click *Create account* and follow the account creation wizard, entering your email address and master password
 
 - if you have Nginx Proxy Manager set up you can set a proxy host for vaultwarden like shown:
-  <img alt="Konfiguracja proxy hosta Vaultwarden w Nginx Proxy Manager" src="../../assets/images/vaultwarden-nginx-setup-2.png" />
+  <img alt="Konfiguracja proxy hosta Vaultwarden w Nginx Proxy Manager" src="assets/images/vaultwarden-nginx-setup-2.png" />
 - if you have this nginx setup you can skip exposing ports to local network by commenting out these lines in compose file (put # at the line start):
   ```
   #  ports:

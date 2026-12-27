@@ -58,7 +58,7 @@
   - alternatively you can look throgh other settings you may want to change
 
 - if you have Nginx Proxy Manager set up you can set a proxy host for filebrowser as shown
-  <img alt="Nginx Proxy Manager add proxy host configuration" src="../../assets/images/filebrowser-proxy-host-configuration.png" />
+  <img alt="Nginx Proxy Manager add proxy host configuration" src="assets/images/filebrowser-proxy-host-configuration.png" />
 - if you have this nginx setup you can skip exposing ports to local network by commenting out these lines in compose file (put # at the line start):
   ```
   #    ports:

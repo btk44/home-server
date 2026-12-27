@@ -41,7 +41,7 @@
 - in a web browser go to address: `192.168.x.x:9443` (your server) and create the first user.
 
 - if you have Nginx Proxy Manager set up you can set a proxy host for portainer as shown
-  <img alt="Portainer proxy host configuration in Nginx Proxy Manager" src="../../assets/images/portainer-proxy-host-configuration.png" />
+  <img alt="Portainer proxy host configuration in Nginx Proxy Manager" src="assets/images/portainer-proxy-host-configuration.png" />
 - if you have this nginx setup you can skip exposing ports to local network by commenting out these lines in compose file (put # at the line start):
   ```
   #  ports:

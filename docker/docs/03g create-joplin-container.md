@@ -51,7 +51,7 @@
   sudo docker compose --file joplin/joplin.compose.yml --env-file .env down
   ```
 - if you have Nginx Proxy Manager set up you can set a proxy host for vaultwarden like shown:
-  <img alt="Joplin proxy host configuration in Nginx Proxy Manager" src="../../assets/images/joplin-proxy-host-configuration.png" />
+  <img alt="Joplin proxy host configuration in Nginx Proxy Manager" src="assets/images/joplin-proxy-host-configuration.png" />
 - if you have this nginx setup you can skip exposing ports to local network by commenting out these lines in compose file (put # at the line start):
   ```
   #  ports:
