@@ -13,7 +13,6 @@ docker_create_container_specific_data() {
 
     mkdir -p "$container_setup_dir/data"
     cp "$SCRIPT_DIR/postgres.compose.yml" "$container_setup_dir/postgres.compose.yml"
-    cp "$SCRIPT_DIR/postgres.config.yml" "$container_setup_dir/data/config.yaml"
 }
 
 docker_post_create_actions() {   
