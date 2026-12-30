@@ -1,3 +1,5 @@
+**English** | [Polski](./README.pl.md)
+
 ## Server setup description
 The main objective of this setup is to setup a PC in a local network that will be a home server. The server will provide multiple services like:
 - nginx proxy manager - for easy-to-remember urls and ssl certificates
